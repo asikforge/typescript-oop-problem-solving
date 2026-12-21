@@ -19,8 +19,10 @@ All code is in [`src/solutions.ts`](./src/solutions.ts).
 
 ## Articles
 
-- [Type Aliases vs Interfaces](./docs/type-vs-interface.md)
-- [Type Narrowing](./docs/type-narrowing.md)
+- [Type Aliases vs Interfaces & Type Narrowing](https://github.com/asikforge/typescript-oop-problem-solving/tree/main/typescript-oop-problem-solving/docs)
+
+- [Solution.ts](https://github.com/asikforge/typescript-oop-problem-solving/tree/main/typescript-oop-problem-solving/src)
+
 
 ## Getting Started
 
