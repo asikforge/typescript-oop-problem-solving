@@ -1,0 +1,17 @@
+{
+  "name": "typescript-oop-problem-solving",
+  "version": "1.0.0",
+  "description": "TypeScript and OOP problem solving",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "typecheck": "tsc"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "typescript": "^7.1.2"
+  }
+}
